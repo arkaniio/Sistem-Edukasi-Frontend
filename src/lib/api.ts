@@ -2,7 +2,7 @@ import axios from 'axios';
 import { useAuthStore } from '../store/auth';
 
 const api = axios.create({
-  baseURL: 'http://127.0.0.1:9000',
+  baseURL: process.env.NEXT_PUBLIC_API_URL || 'https://sistem-edukasi-backend.onrender.com/api',
   headers: {
     'Content-Type': 'application/json',
   },
